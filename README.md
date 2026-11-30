@@ -152,4 +152,3 @@ Choose a license before inviting reuse. No license is included in this project y
 - SQLite is suitable for a demo. Higher-concurrency booking needs a production database and transaction strategy.
 - CORS currently allows all origins and should be restricted before deployment.
 - Review [TEST_CHECKLIST.md](TEST_CHECKLIST.md) for manual verification steps.
-
